@@ -1,50 +1,74 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>PRYVE</title>
-  <style>
-    body {
-      margin: 0;
-      background: #0a0a0a;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 50px;
-    }
-    h1 {
-      font-size: 48px;
-      letter-spacing: 5px;
-    }
-    p {
-      color: #aaa;
-      max-width: 500px;
-      margin: auto;
-    }
-    button {
-      margin-top: 20px;
-      padding: 15px 30px;
-      background: #6c3cff;
-      border: none;
-      color: white;
-      font-size: 16px;
-      cursor: pointer;
-      border-radius: 8px;
-    }
-  </style>
+<meta charset="UTF-8">
+<title>PRYVE</title>
+
+<style>
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1a0f2e, #0a0a0a);
+  color: white;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+h1 {
+  font-size: 60px;
+  letter-spacing: 8px;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #bbb;
+  max-width: 500px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+button {
+  margin-top: 30px;
+  padding: 15px 40px;
+  background: linear-gradient(135deg, #7b3cff, #a855f7);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(123,60,255,0.6);
+}
+
+.glow {
+  margin-top: 40px;
+  font-size: 12px;
+  color: #777;
+  letter-spacing: 2px;
+}
+</style>
 </head>
+
 <body>
 
-  <h1>PRYVE</h1>
+<h1>PRYVE</h1>
 
-  <p>
-    Acceso privado. Conexiones reales.  
-    No es para todos.
-  </p>
+<p>
+Acceso privado. Conexiones reales.<br>
+No es para todos.
+</p>
 
-  <button onclick="window.location.href='https://docs.google.com/forms/d/e/1FAIpQLSdIf4UgdjrnXLXbNZDAvrnwEIbNSboRnPgHhjDI3SzyxV6_0Q/viewform?usp=publish-editor'"
-    Solicitar acceso
-  </button>
+<button onclick="window.location.href='https://docs.google.com/forms/d/e/1FAIpQLSdIf4UgdjrnXLXbNZDAvrnwEIbNSboRnPgHhjDI3SzyxV6_0Q/viewform?usp=publish-editor'">
+Solicitar acceso
+</button>
+
+<div class="glow">
+EXPERIENCIA EXCLUSIVA
+</div>
 
 </body>
 </html>
